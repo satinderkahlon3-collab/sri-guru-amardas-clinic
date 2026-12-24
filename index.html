@@ -94,7 +94,7 @@
         { "@type": "MedicalTherapy", "name": "Kidney dialysis support guidance" },
         { "@type": "MedicalTherapy", "name": "Care for jaundice" },
         { "@type": "MedicalTherapy", "name": "Care for severe / black jaundice" },
-        { "@type": "MedicalTherapy", "name": "Care for liver disorders" },
+        { "@type": "MedicalTherapy", "name": "Care for liver psoriasis" },
         { "@type": "MedicalTherapy", "name": "Care for high blood pressure" },
         { "@type": "MedicalTherapy", "name": "Care for high cholesterol" },
         { "@type": "MedicalTherapy", "name": "Care for prostate enlargement" },
@@ -902,7 +902,7 @@ footer a:hover{color:var(--gold);text-decoration:underline}
       </div>
 
       <div class="grid-3" id="condGrid"></div>
-      <noscript><p style="color:var(--muted);font-weight:600">Listed care areas: Diabetes management, Kidney problems, Kidney dialysis support, Jaundice, Severe/black jaundice, Liver disorders, High blood pressure, High cholesterol, Prostate enlargement, Uterine fibroids, Non-healing wounds, Corns, Nasal polyps, Slow height growth, Loss of appetite, Anaemia, Fertility support.</p></noscript>
+      <noscript><p style="color:var(--muted);font-weight:600">Listed care areas: Diabetes management, Kidney problems, Kidney dialysis support, Jaundice, Severe/black jaundice, Liver psoriasis, High blood pressure, High cholesterol, Prostate enlargement, Uterine fibroids, Non-healing wounds, Corns, Nasal polyps, Slow height growth, Loss of appetite, Anaemia, Fertility support.</p></noscript>
       <p id="condEmpty" style="display:none;color:var(--muted);font-weight:600;margin-top:1rem">
         No matching concern found. Please call <a href="tel:+919876888747" style="color:var(--teal-dark);font-weight:700">98768-88747</a> so the doctor can advise you.
       </p>
@@ -1103,7 +1103,7 @@ footer a:hover{color:var(--gold);text-decoration:underline}
       </details>
       <details class="faq">
         <summary>Which health concerns are supported? <span class="pa">· ਕਿਹੜੀਆਂ ਬੀਮਾਰੀਆਂ ਦਾ ਇਲਾਜ ਹੁੰਦਾ ਹੈ?</span></summary>
-        <p>The clinic lists electropathy care in the New EH Herbal System for diabetes management, kidney problems, jaundice, liver disorders, high BP, cholesterol, prostate enlargement, uterine fibroids, non-healing wounds, nasal polyps, anaemia, appetite loss, and fertility support.</p>
+        <p>The clinic lists electropathy care in the New EH Herbal System for diabetes management, kidney problems, jaundice, liver psoriasis, high BP, cholesterol, prostate enlargement, uterine fibroids, non-healing wounds, nasal polyps, anaemia, appetite loss, and fertility support.</p>
       </details>
       <details class="faq">
         <summary>What should I bring on my first consultation? <span class="pa">· ਪਹਿਲੀ ਮੁਲਾਕਾਤ ’ਤੇ ਕੀ ਲਿਆਈਏ?</span></summary>
@@ -1294,7 +1294,7 @@ var CONDITIONS=[
  ["Kidney dialysis support","ਡਾਇਲਸਿਸ ਤੋਂ ਬਚਾਅ ਦੀ ਕੋਸ਼ਿਸ਼","dialysis kidney","Supportive electropathy guidance alongside regular medical monitoring."],
  ["Jaundice","ਪੀਲੀਆ","jaundice pilia","Care aimed at liver recovery and digestive balance."],
  ["Severe / black jaundice","ਕਾਲਾ ਪੀਲੀਆ","kala pilia hepatitis","Dedicated case assessment based on recent liver reports."],
- ["Liver disorders","ਜਿਗਰ ਰੋਗ","liver jigar","Herbal-system support for chronic liver concerns."],
+ ["Liver psoriasis","ਜਿਗਰ ਰੋਗ","liver psoriasis cirrhosis jigar","Herbal-system support for chronic liver concerns."],
  ["High blood pressure","ਵਧਦਾ ਬਲੱਡ ਪ੍ਰੈਸ਼ਰ","bp blood pressure","Gentle, monitored support for blood pressure stability."],
  ["High cholesterol","ਕੋਲੈਸਟਰੋਲ","cholesterol","Lifestyle and herbal-system guidance for lipid balance."],
  ["Prostate enlargement","ਗਦੂਦਾਂ (ਪਿਸ਼ਾਬ ਰੁਕਾਵਟ)","prostate urine pishab gadud","Non-surgical support for urinary comfort and prostate care."],
@@ -1611,7 +1611,7 @@ function answerFor(raw){
   if(q.indexOf("book")>-1||q.indexOf("appointment")>-1)
     return "Use the Appointment Request form on this page to send your details via WhatsApp, or call 98768-88747 directly (Tue–Sat).";
   if(q.indexOf("care")>-1||q.indexOf("diabetes")>-1||q.indexOf("treat")>-1)
-    return "The clinic lists electropathy care in the New EH Herbal System for diabetes management, kidney care, jaundice, liver disorders, high BP, cholesterol, prostate, fibroids, and more. Call 98768-88747 for guidance on your case.";
+    return "The clinic lists electropathy care in the New EH Herbal System for diabetes management, kidney care, jaundice, liver psoriasis, high BP, cholesterol, prostate, fibroids, and more. Call 98768-88747 for guidance on your case.";
   return "I can help with clinic timings, addresses, services, and booking. For medical questions, please call or WhatsApp 98768-88747.";
 }
 function ask(text){if(!text.trim())return;addMsg(text,"me");setTimeout(function(){addMsg(answerFor(text),"bot");},250);}
