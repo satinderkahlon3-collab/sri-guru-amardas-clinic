@@ -16,6 +16,7 @@
 <meta name="author" content="Dr. Sahib Singh Pannu">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="theme-color" content="#0f2c59">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230f2c59'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%235eead4' font-family='Georgia,serif' font-size='28' font-weight='700'%3ESG%3C/text%3E%3C/svg%3E">
 <meta name="geo.region" content="IN-PB">
 <meta name="geo.placename" content="Jamalpur; Shahbajpur, Tarn Taran, Punjab">
 <meta name="format-detection" content="telephone=yes">
@@ -292,6 +293,7 @@ h1,h2,h3,.display{
 body.lang-en .pa,body.lang-en .pa-sub{display:none!important}
 body.lang-pa .en-only{display:none!important}
 body.lang-pa .pa,body.lang-pa .pa-sub{color:var(--primary)}
+body:not(.lang-pa) .navlinks a .pa{display:none!important}
 
 /* Buttons */
 .btn{
@@ -327,7 +329,9 @@ body.lang-pa .pa,body.lang-pa .pa-sub{color:var(--primary)}
   border-bottom:1px solid var(--line);
 }
 .site-nav .wrap{display:flex;align-items:center;gap:1rem;padding:.75rem 0}
-.brand{display:flex;align-items:center;gap:.75rem;text-decoration:none;margin-right:auto;min-width:0}
+.site-nav .btn-primary{white-space:nowrap;flex:none}
+.brand{display:flex;align-items:center;gap:.75rem;text-decoration:none;margin-right:auto;min-width:0;overflow:hidden}
+.brand-text{min-width:0;overflow:hidden}
 .monogram{
   width:42px;height:42px;border-radius:11px;flex:none;
   background:var(--primary);color:#fff;
@@ -672,8 +676,8 @@ footer a:hover{text-decoration:underline}
     border-top:1px solid var(--line);padding:.5rem .6rem calc(.5rem + env(safe-area-inset-bottom,0px));gap:.45rem;
   }
   .mobile-bar a,.mobile-bar button{
-    flex:1;min-height:46px;border-radius:10px;border:0;font-weight:700;font-size:.8rem;
-    display:flex;align-items:center;justify-content:center;gap:.35rem;text-decoration:none;cursor:pointer;
+    flex:1;min-height:46px;border-radius:10px;border:0;font-weight:700;font-size:.76rem;padding:0 .25rem;
+    display:flex;align-items:center;justify-content:center;gap:.25rem;text-decoration:none;cursor:pointer;white-space:nowrap;
   }
   .mobile-bar .m-call{background:var(--primary);color:#fff}
   .mobile-bar .m-wa{background:var(--wa);color:#fff}
@@ -687,6 +691,9 @@ footer a:hover{text-decoration:underline}
   .topbar .hide-sm{display:none}
   .grid-3,.grid-4,.gallery-grid,.form-row,.foot-grid{grid-template-columns:1fr}
   .site-nav .btn-primary{display:none}
+  .brand-text span{display:none}
+  .brand-text b{font-size:.88rem;overflow:hidden;text-overflow:ellipsis}
+  .lang-switch button{font-size:.72rem;padding:.26rem .42rem}
 }
 @media (prefers-reduced-motion:reduce){
   *{transition:none!important;animation:none!important}
@@ -1214,7 +1221,7 @@ footer a:hover{text-decoration:underline}
 
 <div class="modal" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
   <button class="modal-close" id="lbClose" type="button" aria-label="Close photo">✕</button>
-  <figure style="margin:0"><img id="lbImg" src="" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <figure style="margin:0"><img id="lbImg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt=""><figcaption id="lbCap"></figcaption></figure>
 </div>
 
 <div class="modal" id="legalModal" role="dialog" aria-modal="true" aria-labelledby="legalTitle">
