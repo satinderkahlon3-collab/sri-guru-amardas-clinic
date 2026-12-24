@@ -776,7 +776,7 @@ footer a:hover{color:var(--gold);text-decoration:underline}
       <button type="button" data-lang="pa">ਪੰਜਾਬੀ</button>
     </div>
 
-    <a class="btn btn-primary" href="#appointment">Book Appointment</a>
+    <a class="btn btn-primary" href="#contact">Contact &amp; Visit</a>
     <button class="nav-toggle" id="navToggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileNav">
       <svg width="20" height="20"><use href="#i-menu"/></svg>
     </button>
@@ -788,8 +788,7 @@ footer a:hover{color:var(--gold);text-decoration:underline}
     <a href="#doctors">Doctor Profile</a>
     <a href="#testimonials">Patient Testimonials</a>
     <a href="#faq">FAQ</a>
-    <a href="#contact">Contact &amp; Timings</a>
-    <a href="#appointment" style="color:var(--teal-dark)">Book Appointment →</a>
+    <a href="#contact" style="color:var(--teal-dark)">Contact &amp; Timings →</a>
   </div>
 </nav>
 
@@ -805,9 +804,9 @@ footer a:hover{color:var(--gold);text-decoration:underline}
         <p class="pa" style="color:var(--muted);margin:-.4rem 0 1.4rem;font-size:.95rem">ਲੰਬੇ ਸਮੇਂ ਤੋਂ ਚੱਲ ਰਹੀਆਂ ਸਿਹਤ ਸਮੱਸਿਆਵਾਂ ਲਈ ਨਰਮੀ ਤੇ ਧਿਆਨ ਨਾਲ ਇਲਾਜ — ਸਾਫ਼ ਯੋਜਨਾ ਤੇ ਸਮੇਂ ਸਿਰ ਫਾਲੋ-ਅੱਪ।</p>
 
         <div class="hero-actions">
-          <a class="btn btn-primary" href="#appointment"><svg><use href="#i-cal"/></svg>Book Appointment</a>
+          <a class="btn btn-primary" href="#contact"><svg><use href="#i-pin"/></svg>Visit &amp; Timings</a>
           <a class="btn btn-outline" href="tel:+919876888747"><svg><use href="#i-phone"/></svg>Call 98768-88747</a>
-          <a class="btn btn-wa" href="https://wa.me/918054410889?text=Sat%20Sri%20Akal%20ji%2C%20I%20would%20like%20to%20request%20an%20appointment." target="_blank" rel="noopener"><svg><use href="#i-chat"/></svg>WhatsApp</a>
+          <a class="btn btn-wa" href="https://wa.me/918054410889?text=Sat%20Sri%20Akal%20ji%2C%20I%20would%20like%20to%20enquire%20about%20a%20clinic%20visit." target="_blank" rel="noopener"><svg><use href="#i-chat"/></svg>WhatsApp</a>
         </div>
 
         <div class="trust-strip">
@@ -936,7 +935,7 @@ footer a:hover{color:var(--gold);text-decoration:underline}
             <li><svg><use href="#i-check"/></svg><span><b>Experience:</b> Active practitioner and participant in Punjab electropathy community seminars.</span></li>
           </ul>
           <div style="margin-top:1.35rem;display:flex;gap:.75rem;flex-wrap:wrap">
-            <a class="btn btn-primary" href="#appointment">Request Consultation</a>
+            <a class="btn btn-primary" href="https://wa.me/918054410889" target="_blank" rel="noopener">WhatsApp Clinic</a>
             <a class="btn btn-outline" href="tel:+919876888747">Call 98768-88747</a>
           </div>
         </div>
@@ -1012,83 +1011,8 @@ footer a:hover{color:var(--gold);text-decoration:underline}
     </div>
   </section>
 
-  <!-- 8. APPOINTMENT BOOKING -->
-  <section id="appointment" class="alt" aria-labelledby="book-heading">
-    <div class="wrap">
-      <div class="sec-head">
-        <span class="eyebrow">Appointment Request · <span class="pa">ਅਪਾਇੰਟਮੈਂਟ ਬੇਨਤੀ</span></span>
-        <h2 id="book-heading">Request an Appointment<span class="pa-sub">ਆਪਣੀ ਮੁਲਾਕਾਤ ਲਈ ਬੇਨਤੀ ਭੇਜੋ</span></h2>
-        <p>Submit your details below to prepare an appointment request on WhatsApp. Our clinic team will confirm your token and visit time.</p>
-      </div>
-
-      <div class="book-grid">
-        <form class="book-form" id="bookForm" novalidate>
-          <div class="form-row">
-            <div class="field">
-              <label for="fName">Patient Name * <span class="pa">· ਮਰੀਜ਼ ਦਾ ਨਾਮ</span></label>
-              <input id="fName" name="name" type="text" required autocomplete="name" placeholder="e.g. Gurpreet Singh">
-            </div>
-            <div class="field">
-              <label for="fPhone">Phone Number * <span class="pa">· ਮੋਬਾਈਲ ਨੰਬਰ</span></label>
-              <input id="fPhone" name="phone" type="tel" required inputmode="tel" autocomplete="tel" placeholder="10-digit mobile number">
-            </div>
-          </div>
-
-          <div class="form-row">
-            <div class="field">
-              <label for="fEmail">Email (optional)</label>
-              <input id="fEmail" name="email" type="email" autocomplete="email" placeholder="you@example.com">
-            </div>
-            <div class="field">
-              <label for="fConcern">Required Service / Concern</label>
-              <select id="fConcern" name="concern"></select>
-            </div>
-          </div>
-
-          <div class="form-row">
-            <div class="field">
-              <label for="fDay">Preferred Date</label>
-              <input id="fDay" name="date" type="date">
-              <p class="field-hint">Open Tuesday – Saturday (Closed Sunday &amp; Monday)</p>
-            </div>
-            <div class="field">
-              <label for="fSlot">Preferred Time / Location</label>
-              <select id="fSlot" name="slot">
-                <option value="Jamalpur Morning (Summer 7–10am / Winter 8–10am)">Village Jamalpur · Morning</option>
-                <option value="Shahbajpur Afternoon (Summer 12–6pm / Winter 12–5pm)">Gulalipur Road, Shahbajpur · Afternoon</option>
-                <option value="First available">First available session</option>
-              </select>
-            </div>
-          </div>
-
-          <div class="field">
-            <label for="fNote">Additional Message (optional)</label>
-            <textarea id="fNote" name="note" placeholder="Share current medicines, recent test reports, or questions…"></textarea>
-          </div>
-
-          <button class="btn btn-wa" id="submitBtn" type="submit" style="width:100%">
-            <svg><use href="#i-chat"/></svg>Submit Appointment Request via WhatsApp
-          </button>
-          <p class="field-hint" style="text-align:center;margin-top:.65rem">This prepares a WhatsApp message to +91 80544-10889. Appointments are confirmed by the clinic upon reply.</p>
-          <div class="form-status" id="formMsg" role="status" aria-live="polite"></div>
-        </form>
-
-        <div class="card">
-          <div class="icon-box teal"><svg><use href="#i-clock"/></svg></div>
-          <h3>Before Your Visit</h3>
-          <p style="margin-bottom:.85rem">Walk-in patients are also welcome during clinic hours (Tue–Sat) and receive a queue token at reception.</p>
-          <ul class="checklist">
-            <li><svg><use href="#i-check"/></svg><span>Carry recent blood tests, ultrasound, or X-ray reports if available.</span></li>
-            <li><svg><use href="#i-check"/></svg><span>Bring a list or photo of any medicines you are currently taking.</span></li>
-            <li><svg><use href="#i-check"/></svg><span>Need urgent guidance? Call <a href="tel:+919876888747" style="color:var(--teal-dark);font-weight:700">98768-88747</a> directly.</span></li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 9. FAQ -->
-  <section id="faq" aria-labelledby="faq-heading">
+  <!-- 8. FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faq-heading">
     <div class="wrap">
       <div class="sec-head">
         <span class="eyebrow">FAQ · <span class="pa">ਆਮ ਸਵਾਲ</span></span>
@@ -1118,8 +1042,8 @@ footer a:hover{color:var(--gold);text-decoration:underline}
     </div>
   </section>
 
-  <!-- 10. CONTACT SECTION -->
-  <section id="contact" class="alt" aria-labelledby="contact-heading">
+  <!-- 9. CONTACT SECTION -->
+  <section id="contact" aria-labelledby="contact-heading">
     <div class="wrap">
       <div class="sec-head">
         <span class="eyebrow">Contact &amp; Locations · <span class="pa">ਸੰਪਰਕ ਤੇ ਪਤਾ</span></span>
@@ -1186,7 +1110,7 @@ footer a:hover{color:var(--gold);text-decoration:underline}
           <li><a href="#services">Medical Services</a></li>
           <li><a href="#doctors">Doctor Profile</a></li>
           <li><a href="#testimonials">Testimonials</a></li>
-          <li><a href="#appointment">Book Appointment</a></li>
+          <li><a href="#contact">Contact &amp; Timings</a></li>
         </ul>
       </div>
       <div>
@@ -1223,7 +1147,7 @@ footer a:hover{color:var(--gold);text-decoration:underline}
 <div class="mobile-bar">
   <a class="m-call" href="tel:+919876888747"><svg><use href="#i-phone"/></svg>Call</a>
   <a class="m-wa" href="https://wa.me/918054410889" target="_blank" rel="noopener"><svg><use href="#i-chat"/></svg>WhatsApp</a>
-  <a class="m-book" href="#appointment"><svg><use href="#i-cal"/></svg>Book</a>
+  <a class="m-book" href="#contact"><svg><use href="#i-pin"/></svg>Visit</a>
   <button class="m-ask" type="button" data-open-ask><svg><use href="#i-spark"/></svg>Ask Me</button>
 </div>
 
@@ -1312,22 +1236,18 @@ var CONDITIONS=[
  ["Depression / stress support","ਡਿਪ੍ਰੈਸ਼ਨ / ਮਾਨਸਿਕ ਤਣਾਅ","depression stress anxiety mansik tanav","Confidential consultation and supportive care for mood balance and mental well-being."],
  ["Piles (haemorrhoids)","ਬਵਾਸੀਰ","piles bawaseer haemorrhoids hemorrhoids","Non-surgical herbal-system care for piles and digestive comfort."]
 ];
-var grid=document.getElementById("condGrid"),sel=document.getElementById("fConcern");
+var grid=document.getElementById("condGrid");
 CONDITIONS.forEach(function(c){
   var card=document.createElement("article");
   card.className="card service-card";
   card.setAttribute("data-search",(c[0]+" "+c[1]+" "+c[2]).toLowerCase());
-  card.innerHTML='<div class="icon-box teal"><svg aria-hidden="true"><use href="#i-leaf"/></svg></div><h3 class="en-only"></h3><span class="pa-sub" lang="pa"></span><p class="en-only"></p><a class="service-link" href="#appointment">Enquire / Book →</a>';
+  card.innerHTML='<div class="icon-box teal"><svg aria-hidden="true"><use href="#i-leaf"/></svg></div><h3 class="en-only"></h3><span class="pa-sub" lang="pa"></span><p class="en-only"></p><a class="service-link" target="_blank" rel="noopener">Enquire on WhatsApp →</a>';
   card.querySelector("h3").textContent=c[0];
   card.querySelector(".pa-sub").textContent=c[1];
   card.querySelector("p").textContent=c[3];
-  card.querySelector(".service-link").addEventListener("click",function(){
-    sel.value=c[0]+" · "+c[1];
-    setTimeout(function(){document.getElementById("fName").focus();},350);
-  });
+  card.querySelector(".service-link").href="https://wa.me/"+PHONE+"?text="+encodeURIComponent("Sat Sri Akal ji, I would like to enquire about: "+c[0]);
   grid.appendChild(card);
 });
-sel.innerHTML="<option>General consultation · ਆਮ ਸਲਾਹ</option>"+CONDITIONS.map(function(c){return "<option>"+c[0]+" · "+c[1]+"</option>";}).join("")+"<option>Other / not listed · ਹੋਰ</option>";
 
 var search=document.getElementById("condSearch"),count=document.getElementById("condCount"),empty=document.getElementById("condEmpty");
 function filterConds(){
@@ -1442,102 +1362,6 @@ document.getElementById("loadMapBtn").addEventListener("click",function(){
   box.appendChild(ifr);
 });
 
-/* Appointment Request Form */
-(function(){
-  var n=istNow(),m=("0"+(n.getMonth()+1)).slice(-2),d=("0"+n.getDate()).slice(-2);
-  document.getElementById("fDay").min=n.getFullYear()+"-"+m+"-"+d;
-})();
-var submitting=false;
-document.getElementById("bookForm").addEventListener("submit",function(ev){
-  ev.preventDefault();
-  if(submitting)return;
-  var name=document.getElementById("fName").value.trim();
-  var phone=document.getElementById("fPhone").value.trim();
-  var email=document.getElementById("fEmail").value.trim();
-  var day=document.getElementById("fDay").value;
-  var slot=document.getElementById("fSlot").value;
-  var note=document.getElementById("fNote").value.trim();
-  var msgBox=document.getElementById("formMsg");
-  msgBox.className="form-status show";
-
-  if(!name){
-    msgBox.classList.add("err");
-    msgBox.textContent="Please enter the patient's name.";
-    document.getElementById("fName").focus();
-    return;
-  }
-  if(phone.replace(/\D/g,"").length<10){
-    msgBox.classList.add("err");
-    msgBox.textContent="Please enter a valid 10-digit mobile number.";
-    document.getElementById("fPhone").focus();
-    return;
-  }
-  if(email&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
-    msgBox.classList.add("err");
-    msgBox.textContent="Please enter a valid email address, or leave it blank.";
-    document.getElementById("fEmail").focus();
-    return;
-  }
-  if(day){
-    var wd=new Date(day+"T00:00:00").getDay();
-    if(wd===0||wd===1){
-      msgBox.classList.add("err");
-      msgBox.textContent="The clinic is closed on Sunday and Monday. Please select Tuesday through Saturday.";
-      document.getElementById("fDay").focus();
-      return;
-    }
-  }
-
-  submitting=true;
-  var btn=document.getElementById("submitBtn");
-  btn.disabled=true;
-  setTimeout(function(){submitting=false;btn.disabled=false;},3000);
-
-  var lines=[
-    "Sat Sri Akal Dr. Sahib Singh Pannu ji, I would like to request an appointment:",
-    "Patient Name: "+name,
-    "Phone: "+phone,
-    "Service / Concern: "+sel.value,
-    "Preferred Session: "+slot
-  ];
-  if(email)lines.push("Email: "+email);
-  if(day)lines.push("Preferred Date: "+day);
-  if(note)lines.push("Note: "+note);
-  var url="https://wa.me/"+PHONE+"?text="+encodeURIComponent(lines.join("\n"));
-
-  var payload={
-    patient_name:name,
-    phone:phone,
-    email:email||null,
-    concern:sel.value,
-    preferred_session:slot,
-    preferred_date:day||null,
-    note:note||null,
-    status:"pending"
-  };
-
-  fetch(SUPABASE_URL+"/rest/v1/appointment_requests",{
-    method:"POST",
-    keepalive:true,
-    headers:{
-      "Content-Type":"application/json",
-      "apikey":SUPABASE_KEY,
-      "Prefer":"return=minimal"
-    },
-    body:JSON.stringify(payload)
-  }).catch(function(){});
-
-  msgBox.classList.add("ok");
-  msgBox.textContent="Request saved & opening WhatsApp to send your enquiry to the clinic — please press Send in WhatsApp. If it does not open, ";
-  var waLink=document.createElement("a");
-  waLink.href=url;waLink.target="_blank";waLink.rel="noopener";
-  waLink.style.color="var(--teal-dark)";waLink.style.fontWeight="700";
-  waLink.textContent="click here";
-  msgBox.appendChild(waLink);
-  msgBox.appendChild(document.createTextNode("."));
-  window.open(url,"_blank","noopener");
-});
-
 /* Lightbox */
 var lb=document.getElementById("lightbox"),lbImg=document.getElementById("lbImg"),lbCap=document.getElementById("lbCap"),lbOpener=null;
 function openLb(fig){
@@ -1567,7 +1391,7 @@ var LEGAL={
   privacy:{
     title:"Privacy Policy",
     paras:[
-      "This website saves your appointment request securely in our clinic database and formats a WhatsApp message on your own device so you can send it directly to the clinic (+91 80544-10889).",
+      "This website does not store patient records in an online database. Any enquiries initiated via WhatsApp (+91 80544-10889) or phone (+91 98768-88747) are handled directly between you and the clinic.",
       "Please avoid sharing sensitive medical documents over unencrypted channels unless requested by the clinic."
     ]
   },
@@ -1575,7 +1399,7 @@ var LEGAL={
     title:"Terms & Conditions",
     paras:[
       "Information on this website is provided for general awareness about Sri Guru Amardass Electropathy Clinic and its listed care areas. It does not constitute medical diagnosis or emergency advice.",
-      "Appointment requests sent via WhatsApp are subject to clinic confirmation and doctor availability (Tuesday to Saturday). In a medical emergency, please visit your nearest hospital immediately."
+      "Clinic visits and consultations are subject to doctor availability (Tuesday to Saturday). In a medical emergency, please visit your nearest hospital immediately."
     ]
   }
 };
@@ -1603,7 +1427,7 @@ var fab=document.getElementById("askFab"),panel=document.getElementById("askPane
     chips=document.getElementById("askChips"),form=document.getElementById("askForm"),input=document.getElementById("askInput"),
     greeted=false,askOpener=null;
 function addMsg(t,w){var d=document.createElement("div");d.className="msg "+w;d.textContent=t;body.appendChild(d);body.scrollTop=body.scrollHeight;}
-["Clinic timings?","Where is Shahbajpur branch?","Book appointment","Care areas & diabetes?"].forEach(function(q){
+["Clinic timings?","Where is Shahbajpur branch?","How to visit?","Care areas & diabetes?"].forEach(function(q){
   var b=document.createElement("button");b.type="button";b.textContent=q;
   b.addEventListener("click",function(){ask(q);});chips.appendChild(b);
 });
@@ -1613,17 +1437,17 @@ function answerFor(raw){
     return "Open Tuesday–Saturday (Closed Sun & Mon).\n• Jamalpur (Morning): Summer 7–10am, Winter 8–10am\n• Shahbajpur (Afternoon): Summer 12–6pm, Winter 12–5pm\nStatus now: "+openStatus().text;
   if(q.indexOf("where")>-1||q.indexOf("address")>-1||q.indexOf("shahbajpur")>-1||q.indexOf("location")>-1)
     return "Afternoon Branch: 9R56+4FR, Gulalipur Road, Shahbajpur, Punjab 143415 (Branch No. 02, near Police Lines, Tarn Taran – 143402).\nMorning Clinic: Village Jamalpur, Punjab.";
-  if(q.indexOf("book")>-1||q.indexOf("appointment")>-1)
-    return "Use the Appointment Request form on this page to send your details via WhatsApp, or call 98768-88747 directly (Tue–Sat).";
+  if(q.indexOf("visit")>-1||q.indexOf("book")>-1||q.indexOf("appointment")>-1)
+    return "Walk-ins are welcome Tuesday–Saturday. You can also call 98768-88747 or WhatsApp 80544-10889 before visiting.";
   if(q.indexOf("care")>-1||q.indexOf("diabetes")>-1||q.indexOf("treat")>-1)
     return "The clinic lists electropathy care in the New EH Herbal System for diabetes management, kidney care, jaundice, liver psoriasis, high BP, cholesterol, prostate, fibroids, and more. Call 98768-88747 for guidance on your case.";
-  return "I can help with clinic timings, addresses, services, and booking. For medical questions, please call 98768-88747 or WhatsApp 80544-10889.";
+  return "I can help with clinic timings, addresses, and services. For medical questions, please call 98768-88747 or WhatsApp 80544-10889.";
 }
 function ask(text){if(!text.trim())return;addMsg(text,"me");setTimeout(function(){addMsg(answerFor(text),"bot");},250);}
 function openAsk(opener){
   if(opener)askOpener=opener;
   panel.classList.add("open");fab.setAttribute("aria-expanded","true");
-  if(!greeted){greeted=true;addMsg("Sat Sri Akal ji! Ask me about clinic timings, locations, services, or appointment requests.","bot");}
+  if(!greeted){greeted=true;addMsg("Sat Sri Akal ji! Ask me about clinic timings, locations, or services.","bot");}
   setTimeout(function(){input.focus();},60);
 }
 function closeAsk(){
