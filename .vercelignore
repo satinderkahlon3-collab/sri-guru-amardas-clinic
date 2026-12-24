@@ -1,0 +1,5 @@
+assets-backup/
+qa-screenshots/
+*.md
+*.zip
+.git/
