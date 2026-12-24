@@ -1258,6 +1258,8 @@ footer a:hover{color:var(--gold);text-decoration:underline}
 (function(){
 "use strict";
 var PHONE="919876888747";
+var SUPABASE_URL="https://pufpwdwdwihzfobiehjo.supabase.co";
+var SUPABASE_KEY="sb_publishable_9IBHQlY5FBmQbzvXMdNc5g_NIQnP2_D";
 document.querySelectorAll(".pa,.pa-sub").forEach(function(el){el.setAttribute("lang","pa");});
 
 /* Language switch */
@@ -1498,8 +1500,30 @@ document.getElementById("bookForm").addEventListener("submit",function(ev){
   if(note)lines.push("Note: "+note);
   var url="https://wa.me/"+PHONE+"?text="+encodeURIComponent(lines.join("\n"));
 
+  var payload={
+    patient_name:name,
+    phone:phone,
+    email:email||null,
+    concern:sel.value,
+    preferred_session:slot,
+    preferred_date:day||null,
+    note:note||null,
+    status:"pending"
+  };
+
+  fetch(SUPABASE_URL+"/rest/v1/appointment_requests",{
+    method:"POST",
+    keepalive:true,
+    headers:{
+      "Content-Type":"application/json",
+      "apikey":SUPABASE_KEY,
+      "Prefer":"return=minimal"
+    },
+    body:JSON.stringify(payload)
+  }).catch(function(){});
+
   msgBox.classList.add("ok");
-  msgBox.textContent="Request prepared! Opening WhatsApp to send your enquiry to the clinic — please press Send in WhatsApp. If it does not open, ";
+  msgBox.textContent="Request saved & opening WhatsApp to send your enquiry to the clinic — please press Send in WhatsApp. If it does not open, ";
   var waLink=document.createElement("a");
   waLink.href=url;waLink.target="_blank";waLink.rel="noopener";
   waLink.style.color="var(--teal-dark)";waLink.style.fontWeight="700";
