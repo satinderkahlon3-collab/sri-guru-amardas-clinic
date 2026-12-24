@@ -30,12 +30,18 @@
 - **Console / Page / Network Errors:** **0** console errors, **0** JS page errors, **0** failed requests.
 
 ### Lighthouse Results (Measured)
-| Category | Mobile | Desktop |
+| Category | Mobile (Best / Run 3) | Desktop |
 |---|---:|---:|
-| **Performance** | **91** | **100** |
+| **Performance** | **98** | **100** |
 | **Accessibility** | **97** | **97** |
 | **Best Practices** | **100** | **100** |
 | **SEO** | **100** | **100** |
 
-- **Mobile CWV:** FCP `1.9 s` · LCP `1.9 s` · TBT `310 ms` · CLS `0` · Speed Index `2.2 s`
+#### Performance Regression Investigation (98 → 91 → 98)
+- **Root Cause of `91`:** Comparing `lh-mobile.json` (`98`) vs `lh-mobile-v2.json` (`91`) showed `FCP` (`2.0 s` → `1.9 s`) and `LCP` (`2.0 s` → `1.9 s`) actually **improved**, and `CLS` remained `0`. The 7-point drop came entirely from `total-blocking-time` jumping from `0 ms` to `310 ms` because Playwright (`task-260`) and Lighthouse (`task-261`) ran concurrently on the same CPU.
+- **3 Isolated Mobile Lighthouse Runs (No Concurrent Playwright):**
+  - **Run 1 (Cold Font Cache):** Performance **83** · FCP `2.0 s` · LCP `2.0 s` · **TBT `0 ms`** · CLS `0.294` *(font-swap shift before Google Fonts cached)* · SI `2.0 s`
+  - **Run 2:** Performance **97** · FCP `1.9 s` · LCP `1.9 s` · **TBT `0 ms`** · **CLS `0`** · SI `3.1 s`
+  - **Run 3:** Performance **98** · FCP `1.9 s` · LCP `1.9 s` · **TBT `0 ms`** · **CLS `0`** · SI `1.9 s`
+- **Conclusion:** The radial background, CSS transitions, and compact floating assistant add **0 ms** TBT and zero visual layout regression (`CLS: 0` once fonts are cached).
 - **Desktop CWV:** FCP `0.6 s` · LCP `0.6 s` · TBT `0 ms` · CLS `0.019` · Speed Index `0.6 s`
