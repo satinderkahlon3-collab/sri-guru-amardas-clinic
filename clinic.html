@@ -105,7 +105,10 @@
         { "@type": "MedicalTherapy", "name": "Support for slow height growth in children" },
         { "@type": "MedicalTherapy", "name": "Care for loss of appetite" },
         { "@type": "MedicalTherapy", "name": "Care for low blood / anaemia" },
-        { "@type": "MedicalTherapy", "name": "Childlessness / fertility support" }
+        { "@type": "MedicalTherapy", "name": "Childlessness / fertility support" },
+        { "@type": "MedicalTherapy", "name": "Care for migraine" },
+        { "@type": "MedicalTherapy", "name": "Depression and stress support" },
+        { "@type": "MedicalTherapy", "name": "Care for piles (haemorrhoids)" }
       ],
       "department": [
         { "@id": "#clinic-jamalpur" },
@@ -902,7 +905,7 @@ footer a:hover{color:var(--gold);text-decoration:underline}
       </div>
 
       <div class="grid-3" id="condGrid"></div>
-      <noscript><p style="color:var(--muted);font-weight:600">Listed care areas: Diabetes management, Kidney problems, Kidney dialysis support, Jaundice, Severe/black jaundice, Liver psoriasis, High blood pressure, High cholesterol, Prostate enlargement, Uterine fibroids, Non-healing wounds, Corns, Nasal polyps, Slow height growth, Loss of appetite, Anaemia, Fertility support.</p></noscript>
+      <noscript><p style="color:var(--muted);font-weight:600">Listed care areas: Diabetes management, Kidney problems, Kidney dialysis support, Jaundice, Severe/black jaundice, Liver psoriasis, High blood pressure, High cholesterol, Prostate enlargement, Uterine fibroids, Non-healing wounds, Corns, Nasal polyps, Slow height growth, Loss of appetite, Anaemia, Fertility support, Migraine, Depression / stress support, Piles (haemorrhoids).</p></noscript>
       <p id="condEmpty" style="display:none;color:var(--muted);font-weight:600;margin-top:1rem">
         No matching concern found. Please call <a href="tel:+919876888747" style="color:var(--teal-dark);font-weight:700">98768-88747</a> so the doctor can advise you.
       </p>
@@ -1103,7 +1106,7 @@ footer a:hover{color:var(--gold);text-decoration:underline}
       </details>
       <details class="faq">
         <summary>Which health concerns are supported? <span class="pa">· ਕਿਹੜੀਆਂ ਬੀਮਾਰੀਆਂ ਦਾ ਇਲਾਜ ਹੁੰਦਾ ਹੈ?</span></summary>
-        <p>The clinic lists electropathy care in the New EH Herbal System for diabetes management, kidney problems, jaundice, liver psoriasis, high BP, cholesterol, prostate enlargement, uterine fibroids, non-healing wounds, nasal polyps, anaemia, appetite loss, and fertility support.</p>
+        <p>The clinic lists electropathy care in the New EH Herbal System for diabetes management, kidney problems, jaundice, liver psoriasis, high BP, cholesterol, prostate enlargement, uterine fibroids, non-healing wounds, nasal polyps, anaemia, appetite loss, fertility support, migraine, depression, and piles.</p>
       </details>
       <details class="faq">
         <summary>What should I bring on my first consultation? <span class="pa">· ਪਹਿਲੀ ਮੁਲਾਕਾਤ ’ਤੇ ਕੀ ਲਿਆਈਏ?</span></summary>
@@ -1304,8 +1307,11 @@ var CONDITIONS=[
  ["Nasal polyps","ਨੱਕ ਵਿੱਚ ਮਾਸ ਵਧਣਾ","nose polyp nakk","Supportive care for nasal growth and breathing comfort."],
  ["Slow height growth in children","ਕੱਦ ਵਧਣ ਵਿੱਚ ਰੁਕਾਵਟ","height kadd growth child","Nutritional and herbal-system guidance for growing children."],
  ["Loss of appetite","ਭੁੱਖ ਨਾ ਲੱਗਣਾ","appetite bhukh","Digestive support to restore natural appetite."],
- ["Low blood / anaemia","ਖੂਨ ਦੀ ਕਮੀ","anaemia anemia blood khoon","Supportive care for haemoglobin and energy levels."],
- ["Childlessness / fertility support","ਬੇ-ਔਲਾਦ","fertility infertility aulad baby","Confidential consultation and individualized couple support."]
+ ["Low blood / anaemia","ਖੂਨ ਦੀ ਕਮੀ","anaemia anemia aneamia blood khoon","Supportive care for haemoglobin and energy levels."],
+ ["Childlessness / fertility support","ਬੇ-ਔਲਾਦ","fertility infertility aulad baby","Confidential consultation and individualized couple support."],
+ ["Migraine","ਮਾਈਗ੍ਰੇਨ (ਅੱਧੇ ਸਿਰ ਦਾ ਦਰਦ)","migraine headache sir dard","Gentle herbal-system support for recurring migraine and headache relief."],
+ ["Depression / stress support","ਡਿਪ੍ਰੈਸ਼ਨ / ਮਾਨਸਿਕ ਤਣਾਅ","depression stress anxiety mansik tanav","Confidential consultation and supportive care for mood balance and mental well-being."],
+ ["Piles (haemorrhoids)","ਬਵਾਸੀਰ","piles bawaseer haemorrhoids hemorrhoids","Non-surgical herbal-system care for piles and digestive comfort."]
 ];
 var grid=document.getElementById("condGrid"),sel=document.getElementById("fConcern");
 CONDITIONS.forEach(function(c){
