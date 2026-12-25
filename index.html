@@ -126,7 +126,7 @@
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "8RG7+478, Village Jamalpur",
-        "addressLocality": "Jamalpur",
+        "addressLocality": "Jamalpur, Tarn Taran",
         "addressRegion": "Punjab",
         "postalCode": "143415",
         "addressCountry": "IN"
@@ -1090,8 +1090,8 @@ footer a:hover{color:var(--gold);text-decoration:underline}
           <div class="icon-box teal"><svg><use href="#i-phone"/></svg></div>
           <h3>Addresses &amp; Direct Contact</h3>
           <address style="color:var(--muted);font-size:.94rem;margin-bottom:.9rem">
-            <b style="color:var(--primary)">Afternoon Branch:</b> 9R56+4FR, Gulalipur Road, Shahbajpur, Punjab 143415<br><br>
-            <b style="color:var(--primary)">Morning / Home Clinic:</b> 8RG7+478, Village Jamalpur, Punjab 143415
+            <b style="color:var(--primary)">Afternoon Branch:</b> 9R56+4FR, Gulalipur Road, Shahbajpur, Dist. Tarn Taran, Punjab 143415<br><br>
+            <b style="color:var(--primary)">Morning / Home Clinic:</b> 8RG7+478, Village Jamalpur, Dist. Tarn Taran, Punjab 143415
           </address>
           <p style="font-size:.96rem;margin-bottom:1rem">
             <b>Phone:</b> <a href="tel:+919876888747" style="color:var(--teal-dark);font-weight:700">98768-88747</a><br>
@@ -1362,7 +1362,7 @@ renderQueue();
 
 /* Copy Address with fallback */
 document.getElementById("copyAddress").addEventListener("click",function(){
-  var addr="Sri Guru Amardass Electropathy Clinic — Home/Morning: 8RG7+478, Village Jamalpur, Punjab 143415 / Afternoon: 9R56+4FR, Gulalipur Road, Shahbajpur, Punjab 143415. Phone: 98768-88747.";
+  var addr="Sri Guru Amardass Electropathy Clinic — Home/Morning: 8RG7+478, Village Jamalpur, Dist. Tarn Taran, Punjab 143415 / Afternoon: 9R56+4FR, Gulalipur Road, Shahbajpur, Dist. Tarn Taran, Punjab 143415. Phone: 98768-88747.";
   function done(){document.getElementById("copyMsg").style.display="block";}
   if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(addr).then(done,fallback);}
   else{fallback();}
@@ -1458,7 +1458,7 @@ function answerFor(raw){
   if(q.indexOf("timing")>-1||q.indexOf("open")>-1||q.indexOf("hour")>-1)
     return "Open Tuesday–Saturday (Closed Sun & Mon).\n• Jamalpur (Morning): Summer 7–10am, Winter 8–10am\n• Shahbajpur (Afternoon): Summer 12–6pm, Winter 12–5pm\nStatus now: "+openStatus().text;
   if(q.indexOf("where")>-1||q.indexOf("address")>-1||q.indexOf("shahbajpur")>-1||q.indexOf("location")>-1)
-    return "Afternoon Branch: 9R56+4FR, Gulalipur Road, Shahbajpur, Punjab 143415.\nMorning / Home Clinic: 8RG7+478, Village Jamalpur, Punjab 143415.";
+    return "Afternoon Branch: 9R56+4FR, Gulalipur Road, Shahbajpur, Dist. Tarn Taran, Punjab 143415.\nMorning / Home Clinic: 8RG7+478, Village Jamalpur, Dist. Tarn Taran, Punjab 143415.";
   if(q.indexOf("visit")>-1||q.indexOf("book")>-1||q.indexOf("appointment")>-1)
     return "Walk-ins are welcome Tuesday–Saturday. You can also call 98768-88747 or WhatsApp 80544-10889 before visiting.";
   if(q.indexOf("care")>-1||q.indexOf("diabetes")>-1||q.indexOf("treat")>-1)
