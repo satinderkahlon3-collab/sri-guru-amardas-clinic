@@ -108,7 +108,8 @@
         { "@type": "MedicalTherapy", "name": "Childlessness / fertility support" },
         { "@type": "MedicalTherapy", "name": "Care for migraine" },
         { "@type": "MedicalTherapy", "name": "Depression and stress support" },
-        { "@type": "MedicalTherapy", "name": "Care for piles (haemorrhoids)" }
+        { "@type": "MedicalTherapy", "name": "Care for piles (haemorrhoids)" },
+        { "@type": "MedicalTherapy", "name": "Care for paralysis" }
       ],
       "department": [
         { "@id": "#clinic-jamalpur" },
@@ -901,7 +902,7 @@ footer a:hover{color:var(--gold);text-decoration:underline}
       </div>
 
       <div class="grid-3" id="condGrid"></div>
-      <noscript><p style="color:var(--muted);font-weight:600">Listed care areas: Diabetes management, Kidney problems, Kidney dialysis support, Jaundice, Severe/black jaundice, Liver cirrhosis, High blood pressure, High cholesterol, Prostate enlargement, Uterine fibroids, Non-healing wounds, Corns, Nasal polyps, Slow height growth, Loss of appetite, Fertility support, Migraine, Depression / stress support, Piles (haemorrhoids).</p></noscript>
+      <noscript><p style="color:var(--muted);font-weight:600">Listed care areas: Diabetes management, Kidney problems, Kidney dialysis support, Jaundice, Severe/black jaundice, Liver cirrhosis, High blood pressure, High cholesterol, Prostate enlargement, Uterine fibroids, Non-healing wounds, Corns, Nasal polyps, Slow height growth, Loss of appetite, Fertility support, Migraine, Depression / stress support, Piles (haemorrhoids), Paralysis.</p></noscript>
       <p id="condEmpty" style="display:none;color:var(--muted);font-weight:600;margin-top:1rem">
         No matching concern found. Please call <a href="tel:+919876888747" style="color:var(--teal-dark);font-weight:700">98768-88747</a> so the doctor can advise you.
       </p>
@@ -1027,7 +1028,7 @@ footer a:hover{color:var(--gold);text-decoration:underline}
       </details>
       <details class="faq">
         <summary>Which health concerns are supported? <span class="pa">· ਕਿਹੜੀਆਂ ਬੀਮਾਰੀਆਂ ਦਾ ਇਲਾਜ ਹੁੰਦਾ ਹੈ?</span></summary>
-        <p>The clinic lists electropathy care in the New EH Herbal System for diabetes management, kidney problems, jaundice, liver cirrhosis, high BP, cholesterol, prostate enlargement, uterine fibroids, non-healing wounds, nasal polyps, appetite loss, fertility support, migraine, depression, and piles.</p>
+        <p>The clinic lists electropathy care in the New EH Herbal System for diabetes management, kidney problems, jaundice, liver cirrhosis, high BP, cholesterol, prostate enlargement, uterine fibroids, non-healing wounds, nasal polyps, appetite loss, fertility support, migraine, depression, piles, and paralysis.</p>
       </details>
       <details class="faq">
         <summary>What should I bring on my first consultation? <span class="pa">· ਪਹਿਲੀ ਮੁਲਾਕਾਤ ’ਤੇ ਕੀ ਲਿਆਈਏ?</span></summary>
@@ -1233,17 +1234,19 @@ var CONDITIONS=[
  ["Childlessness / fertility support","ਬੇ-ਔਲਾਦ","fertility infertility aulad baby","Confidential consultation and individualized couple support."],
  ["Migraine","ਮਾਈਗ੍ਰੇਨ (ਅੱਧੇ ਸਿਰ ਦਾ ਦਰਦ)","migraine headache sir dard","Gentle herbal-system support for recurring migraine and headache relief."],
  ["Depression / stress support","ਡਿਪ੍ਰੈਸ਼ਨ / ਮਾਨਸਿਕ ਤਣਾਅ","depression stress anxiety mansik tanav","Confidential consultation and supportive care for mood balance and mental well-being."],
- ["Piles (haemorrhoids)","ਬਵਾਸੀਰ","piles bawaseer haemorrhoids hemorrhoids","Non-surgical herbal-system care for piles and digestive comfort."]
+ ["Piles (haemorrhoids)","ਬਵਾਸੀਰ","piles bawaseer haemorrhoids hemorrhoids","Non-surgical herbal-system care for piles and digestive comfort."],
+ ["Paralysis","ਅਧਰੰਗ (ਪੈਰਾਲਿਸਿਸ)","paralysis adhrang adhe ghante half hour special treatment","Special electropathy treatment for paralysis patients.","ਅੱਧੇ ਘੰਟੇ ਵਿੱਚ ਬਿਲਕੁਲ ਠੀਕ ਹੋਏ ਮਰੀਜ਼ — ਇਹ ਸਪੈਸ਼ਲ ਟ੍ਰੀਟਮੈਂਟ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ।"]
 ];
 var grid=document.getElementById("condGrid");
 CONDITIONS.forEach(function(c){
   var card=document.createElement("article");
   card.className="card service-card";
   card.setAttribute("data-search",(c[0]+" "+c[1]+" "+c[2]).toLowerCase());
-  card.innerHTML='<div class="icon-box teal"><svg aria-hidden="true"><use href="#i-leaf"/></svg></div><h3 class="en-only"></h3><span class="pa-sub" lang="pa"></span><p class="en-only"></p><a class="service-link" target="_blank" rel="noopener">Enquire on WhatsApp →</a>';
+  card.innerHTML='<div class="icon-box teal"><svg aria-hidden="true"><use href="#i-leaf"/></svg></div><h3 class="en-only"></h3><span class="pa-sub" lang="pa"></span><p class="en-only"></p>'+(c[4]?'<p class="pa" lang="pa" style="font-size:.9rem;font-weight:600;color:var(--primary);margin:-.3rem 0 .85rem"></p>':'')+'<a class="service-link" target="_blank" rel="noopener">Enquire on WhatsApp →</a>';
   card.querySelector("h3").textContent=c[0];
   card.querySelector(".pa-sub").textContent=c[1];
-  card.querySelector("p").textContent=c[3];
+  card.querySelector("p.en-only").textContent=c[3];
+  if(c[4])card.querySelector("p.pa").textContent=c[4];
   card.querySelector(".service-link").href="https://wa.me/"+PHONE+"?text="+encodeURIComponent("Sat Sri Akal ji, I would like to enquire about: "+c[0]);
   grid.appendChild(card);
 });
@@ -1391,8 +1394,8 @@ function answerFor(raw){
     return "Afternoon Branch: 9R56+4FR, Gulalipur Road, Shahbajpur, Dist. Tarn Taran, Punjab 143415.\nMorning / Home Clinic: 8RG7+478, Village Jamalpur, Dist. Tarn Taran, Punjab 143415.";
   if(q.indexOf("visit")>-1||q.indexOf("book")>-1||q.indexOf("appointment")>-1)
     return "Walk-ins are welcome Tuesday–Saturday. You can also call 98768-88747 or WhatsApp 80544-10889 before visiting.";
-  if(q.indexOf("care")>-1||q.indexOf("diabetes")>-1||q.indexOf("treat")>-1)
-    return "The clinic lists electropathy care in the New EH Herbal System for diabetes management, kidney care, jaundice, liver cirrhosis, high BP, cholesterol, prostate, fibroids, and more. Call 98768-88747 for guidance on your case.";
+  if(q.indexOf("care")>-1||q.indexOf("diabetes")>-1||q.indexOf("treat")>-1||q.indexOf("paralysis")>-1)
+    return "The clinic lists electropathy care in the New EH Herbal System for diabetes management, kidney care, jaundice, liver cirrhosis, high BP, cholesterol, prostate, fibroids, paralysis, and more. Call 98768-88747 for guidance on your case.";
   return "I can help with clinic timings, addresses, and services. For medical questions, please call 98768-88747 or WhatsApp 80544-10889.";
 }
 function ask(text){if(!text.trim())return;addMsg(text,"me");setTimeout(function(){addMsg(answerFor(text),"bot");},250);}
