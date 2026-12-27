@@ -880,29 +880,6 @@ footer a:hover{color:var(--gold);text-decoration:underline}
           </ul>
         </div>
       </div>
-
-      <!-- Patient Tracker Demo (Preserved functional preview) -->
-      <div class="tracker-box" id="tracker" aria-label="Patient tracker interactive preview">
-        <div class="tracker-top">
-          <div>
-            <h3 style="font-size:1.3rem">Digital Patient Queue &amp; Follow-up Preview</h3>
-            <span style="font-size:.86rem;color:var(--muted)" id="trackerSession"></span>
-          </div>
-          <span class="demo-badge">Interactive Demo · Sample Tokens Only</span>
-        </div>
-        <div class="tb-grid">
-          <div class="tb-stat now"><div class="n" id="boardNow" aria-live="polite">3</div><div class="l">Now Serving</div></div>
-          <div class="tb-stat"><div class="n" id="stNext">4</div><div class="l">Next Token</div></div>
-          <div class="tb-stat"><div class="n" id="stWaiting">2</div><div class="l">Waiting</div></div>
-          <div class="tb-stat"><div class="n" id="stSeen">2</div><div class="l">Seen Today</div></div>
-        </div>
-        <div class="queue-list" id="queueList"></div>
-        <div class="tracker-actions">
-          <button class="btn btn-teal" type="button" id="addToken">+ Add Walk-in Token</button>
-          <button class="btn btn-outline" type="button" id="nextPatient">Call Next Patient →</button>
-          <button class="btn btn-outline" type="button" id="resetQueue">Reset Demo</button>
-        </div>
-      </div>
     </div>
   </section>
 
@@ -1310,55 +1287,8 @@ function paintOpen(){
   var st=openStatus();
   document.getElementById("openDot").classList.toggle("closed",!st.open);
   document.getElementById("openText").textContent=st.text;
-  var n=istNow();
-  document.getElementById("trackerSession").textContent=n.toLocaleDateString("en-IN",{weekday:"long",day:"numeric",month:"short"})+" · "+st.text;
 }
 paintOpen(); setInterval(paintOpen,60000);
-
-/* Patient Tracker Demo */
-var seed=[
- {token:1,label:"Patient A",note:"Follow-up visit",status:"done"},
- {token:2,label:"Patient B",note:"Reports review",status:"done"},
- {token:3,label:"Patient C",note:"In consultation",status:"now"},
- {token:4,label:"Patient D",note:"New case",status:"wait"},
- {token:5,label:"Patient E",note:"Medicine refill + review",status:"wait"}
-];
-var queue=JSON.parse(JSON.stringify(seed)),nextToken=6;
-var qList=document.getElementById("queueList");
-function renderQueue(){
-  qList.innerHTML="";
-  queue.forEach(function(q){
-    var row=document.createElement("div");row.className="qrow";
-    var st=q.status==="now"?'<span class="qstatus now">With doctor</span>':q.status==="wait"?'<span class="qstatus wait">Waiting</span>':'<span class="qstatus done">Seen ✓</span>';
-    row.innerHTML='<span class="qtoken">'+q.token+'</span><span class="who"><b></b><span></span></span>'+st;
-    row.querySelector("b").textContent=q.label+" · Token "+q.token;
-    row.querySelector(".who span").textContent=q.note;
-    qList.appendChild(row);
-  });
-  var now=queue.filter(function(q){return q.status==="now"})[0];
-  var nxt=queue.filter(function(q){return q.status==="wait"})[0];
-  var waiting=queue.filter(function(q){return q.status==="wait"}).length;
-  var seen=queue.filter(function(q){return q.status==="done"}).length;
-  document.getElementById("boardNow").textContent=now?now.token:"—";
-  document.getElementById("stNext").textContent=nxt?nxt.token:"—";
-  document.getElementById("stWaiting").textContent=waiting;
-  document.getElementById("stSeen").textContent=seen;
-}
-document.getElementById("addToken").addEventListener("click",function(){
-  queue.push({token:nextToken,label:"Walk-in patient",note:"Token issued at reception",status:"wait"});
-  nextToken++; renderQueue();
-});
-document.getElementById("nextPatient").addEventListener("click",function(){
-  var cur=queue.filter(function(q){return q.status==="now"})[0];
-  if(cur){cur.status="done";cur.note="Visit complete · follow-up saved";}
-  var nxt=queue.filter(function(q){return q.status==="wait"})[0];
-  if(nxt){nxt.status="now";nxt.note="Called in · with doctor";}
-  renderQueue();
-});
-document.getElementById("resetQueue").addEventListener("click",function(){
-  queue=JSON.parse(JSON.stringify(seed));nextToken=6;renderQueue();
-});
-renderQueue();
 
 /* Copy Address with fallback */
 document.getElementById("copyAddress").addEventListener("click",function(){
