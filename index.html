@@ -90,12 +90,13 @@
       ],
       "knowsAbout": ["Electropathy", "New EH Herbal System (Italian tradition)"],
       "availableService": [
+        { "@type": "MedicalTherapy", "name": "Care for paralysis" },
+        { "@type": "MedicalTherapy", "name": "Care for liver cirrhosis" },
         { "@type": "MedicalTherapy", "name": "Diabetes management" },
         { "@type": "MedicalTherapy", "name": "Care for kidney problems" },
         { "@type": "MedicalTherapy", "name": "Kidney dialysis support guidance" },
         { "@type": "MedicalTherapy", "name": "Care for jaundice" },
         { "@type": "MedicalTherapy", "name": "Care for severe / black jaundice" },
-        { "@type": "MedicalTherapy", "name": "Care for liver cirrhosis" },
         { "@type": "MedicalTherapy", "name": "Care for high blood pressure" },
         { "@type": "MedicalTherapy", "name": "Care for high cholesterol" },
         { "@type": "MedicalTherapy", "name": "Care for prostate enlargement" },
@@ -108,8 +109,7 @@
         { "@type": "MedicalTherapy", "name": "Childlessness / fertility support" },
         { "@type": "MedicalTherapy", "name": "Care for migraine" },
         { "@type": "MedicalTherapy", "name": "Depression and stress support" },
-        { "@type": "MedicalTherapy", "name": "Care for piles (haemorrhoids)" },
-        { "@type": "MedicalTherapy", "name": "Care for paralysis" }
+        { "@type": "MedicalTherapy", "name": "Care for piles (haemorrhoids)" }
       ],
       "department": [
         { "@id": "#clinic-jamalpur" },
@@ -1233,12 +1233,13 @@ mobileNav.querySelectorAll("a").forEach(function(a){
 
 /* Services / Care Areas */
 var CONDITIONS=[
+ ["Paralysis","ਅਧਰੰਗ (ਪੈਰਾਲਿਸਿਸ)","paralysis adhrang adhe ghante half hour special treatment","Special electropathy treatment for paralysis patients.","ਅੱਧੇ ਘੰਟੇ ਵਿੱਚ ਬਿਲਕੁਲ ਠੀਕ ਹੋਏ ਮਰੀਜ਼ — ਇਹ ਸਪੈਸ਼ਲ ਟ੍ਰੀਟਮੈਂਟ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ।"],
+ ["Liver cirrhosis","ਜਿਗਰ ਰੋਗ","liver cirrhosis jigar","Herbal-system support for chronic liver concerns."],
  ["Diabetes management","ਸ਼ੂਗਰ ਦੀ ਸੰਭਾਲ","diabetes sugar madhumeh","Supportive herbal-system care and ongoing follow-up for blood sugar management."],
  ["Kidney problems","ਗੁਰਦੇ ਖ਼ਰਾਬ ਹੋਣਾ","kidney gurda renal","Individualized case review for kidney concerns with report tracking."],
  ["Kidney dialysis support","ਡਾਇਲਸਿਸ ਤੋਂ ਬਚਾਅ ਦੀ ਕੋਸ਼ਿਸ਼","dialysis kidney","Supportive electropathy guidance alongside regular medical monitoring."],
  ["Jaundice","ਪੀਲੀਆ","jaundice pilia","Care aimed at liver recovery and digestive balance."],
  ["Severe / black jaundice","ਕਾਲਾ ਪੀਲੀਆ","kala pilia hepatitis","Dedicated case assessment based on recent liver reports."],
- ["Liver cirrhosis","ਜਿਗਰ ਰੋਗ","liver cirrhosis jigar","Herbal-system support for chronic liver concerns."],
  ["High blood pressure","ਵਧਦਾ ਬਲੱਡ ਪ੍ਰੈਸ਼ਰ","bp blood pressure","Gentle, monitored support for blood pressure stability."],
  ["High cholesterol","ਕੋਲੈਸਟਰੋਲ","cholesterol","Lifestyle and herbal-system guidance for lipid balance."],
  ["Prostate enlargement","ਗਦੂਦਾਂ (ਪਿਸ਼ਾਬ ਰੁਕਾਵਟ)","prostate urine pishab gadud","Non-surgical support for urinary comfort and prostate care."],
@@ -1251,8 +1252,7 @@ var CONDITIONS=[
  ["Childlessness / fertility support","ਬੇ-ਔਲਾਦ","fertility infertility aulad baby","Confidential consultation and individualized couple support."],
  ["Migraine","ਮਾਈਗ੍ਰੇਨ (ਅੱਧੇ ਸਿਰ ਦਾ ਦਰਦ)","migraine headache sir dard","Gentle herbal-system support for recurring migraine and headache relief."],
  ["Depression / stress support","ਡਿਪ੍ਰੈਸ਼ਨ / ਮਾਨਸਿਕ ਤਣਾਅ","depression stress anxiety mansik tanav","Confidential consultation and supportive care for mood balance and mental well-being."],
- ["Piles (haemorrhoids)","ਬਵਾਸੀਰ","piles bawaseer haemorrhoids hemorrhoids","Non-surgical herbal-system care for piles and digestive comfort."],
- ["Paralysis","ਅਧਰੰਗ (ਪੈਰਾਲਿਸਿਸ)","paralysis adhrang adhe ghante half hour special treatment","Special electropathy treatment for paralysis patients.","ਅੱਧੇ ਘੰਟੇ ਵਿੱਚ ਬਿਲਕੁਲ ਠੀਕ ਹੋਏ ਮਰੀਜ਼ — ਇਹ ਸਪੈਸ਼ਲ ਟ੍ਰੀਟਮੈਂਟ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ।"]
+ ["Piles (haemorrhoids)","ਬਵਾਸੀਰ","piles bawaseer haemorrhoids hemorrhoids","Non-surgical herbal-system care for piles and digestive comfort."]
 ];
 var grid=document.getElementById("condGrid");
 CONDITIONS.forEach(function(c){
